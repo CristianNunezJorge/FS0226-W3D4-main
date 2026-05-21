@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calendario</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/img/favicon-16x16.png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <!--NOME DEL MESE-->
+        <h1></h1>
+        <!--GRIGLIA CALENDARIO-->
+        <div id="calendar"></div>
+        <!--IMPEGNI-->
+        <h2>Add Meeting</h2>
+
+        <div id="addMeeting">
+          <div>
+            <h4>Meeting Day</h4>
+            <input type="text" class="inputValue" id="newMeetingDay" disabled />
+          </div>
+          <form>
+            <div>
+              <h4>Meeting Time</h4>
+              <input type="time" class="inputValue" id="newMeetingTime"/>
+            </div>
+            <div>
+              <h4>Meeting Name</h4>
+              <input type="text" id="newMeetingName" class="inputValue" placeholder="Inserisci l'impegno" />
+            </div>
+            <div>
+              <h4>Add</h4>
+              <button type="submit" class="inputValue" id="bottone">Send Meeting</button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!--lista impegni-->
+      <article>
+        <div id="appointments">
+            <h2>Impegni del Giorno</h2>
+
+            <ul></ul>
+        </div>
+      </article>
+    </div>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
